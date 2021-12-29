@@ -21,7 +21,8 @@
 |3|Battery|Device that store chemical energy and converts it to electrical energy|
 |4|servo motor|Electromechanical device that produces torque and velocity based on the supplied current and voltage|
 |5|Gears|Which is the ratio of output force to input force in a system|
-|6|
+|6|Wire|
+|7|Ir sensor|
 
 
 
