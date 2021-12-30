@@ -2,7 +2,7 @@
 
 ## Team information
 
-|Sl.no|Student name|Student usn|Roll no|E-mail|Contact no|
+|Sl.no|Student name|Student USN|Roll no|E-mail|Contact no|
 |-----|------------|-----------|-------|------|----------|
 |1|Sushant Bhajantri|01fe21bcv009|108|01fe21bcv009@kletech.ac.in|8310464248|
 |2|Kartik Gayakwad|01fe21bcv008|107|01fe21bcv008@kletech.ac.in|7483354962|
@@ -44,9 +44,11 @@
 ###  A DC motor is an electrical machine that converts electrical energy into mechanical energy. In a DC motor, the input electrical energy is the direct current which is transformed into the mechanical rotation. It works on the principle of Lorentz Law, When kept in a magnetic field, a current-carrying conductor gains torque and develops a tendency to move. In short, when electric fields and magnetic fields interact, a mechanical force arises. This is the principle on which the DC motors work.
 
 ## 3)BATTERY
+
+![](https://himaxelectronics.com/wp-content/uploads/2019/08/18650-12V-40Ah-battery.jpg)
+
+
 ### A battery is a device that stores chemical energy and converts it to electrical energy. The chemical reactions in a battery involve the flow of electrons from one material (electrode) to another, through an external circuit. when two dissimilar metals are immersed in an electrolyte, there will be a potential difference produced between these metals. If two different kinds of metals are immersed in the same electrolyte solution, one of them will gain and the other one will lose electrons. Which metal (or metallic compound) will gain or lose electrons, depend upon the electron affinity of these metals. The metal with low electron affinity will gain electrons from the negative ions of the electrolyte solution. On the other hand, the metal with high electron affinity will release electrons and these electrons come out into the electrolyte solution and are added to the positive ions of the solution. As a result, there will be a difference in electron concentration between these two metals.This difference in electron concentration causes an electrical potential difference developed between the metals. This electrical potential difference or emf can be utilized as a source of voltage in any electronics or electrical circuit. This is how a battery works
-
-
 
 
 ## 4) Servo motor
@@ -69,6 +71,9 @@
 ### •	Rack and pinion
 
 ## 6)Receiver circuit
+
+
+
 ### The receiver uses electronic filters to separate the desired  frequency signal there will be an electronic amplifier to increase the power of the signal for further processing, and finally recovers the desired information through demodulation.
 
 
