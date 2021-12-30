@@ -98,9 +98,11 @@
 
 ![](https://github.com/A-Division-2021-2022-Odd/Repo-01/blob/main/stunning_borwo-elzing_1AxSYIVIKv.png)
 
+![](https://accelmove.com/wp-content/uploads/2021/07/ir_sensor_5.png)
 
 # REFERENCE
 [https://youtu.be/DfznnKUwywQ](https://youtu.be/DfznnKUwywQ)
+(From 1:36 - 2:30 )
 
 
 
