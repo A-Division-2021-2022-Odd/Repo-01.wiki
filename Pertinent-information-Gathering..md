@@ -93,6 +93,8 @@
 
 ![](https://github.com/A-Division-2021-2022-Odd/Repo-01/blob/main/Model%201.jpg)
 
+![](https://github.com/A-Division-2021-2022-Odd/Repo-01/blob/main/Model%202.jpg)
+
 
 # REFERENCE
 [https://youtu.be/DfznnKUwywQ](https://youtu.be/DfznnKUwywQ)
