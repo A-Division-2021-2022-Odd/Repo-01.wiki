@@ -72,6 +72,7 @@
 
 ## 6)Receiver circuit
 
+![](https://github.com/A-Division-2021-2022-Odd/Repo-01/blob/main/x12-rc-drone-spare-parts-receiver-board-1571992816857.jpg)
 
 
 ### The receiver uses electronic filters to separate the desired  frequency signal there will be an electronic amplifier to increase the power of the signal for further processing, and finally recovers the desired information through demodulation.
