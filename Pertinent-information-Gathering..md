@@ -17,15 +17,15 @@
 
 |Sl.no|Components or parts used|Mechanism\Working principle identified|Links|
 |-----|------------------------|-------------------------------------|-----|
-|1|Arduino|open source platform easy to use hardware and software|
-|2|Dc motor|Electrical machine that convert electrical energy into mechanical energy|
-|3|Battery|Device that store chemical energy and converts it to electrical energy|
-|4|Servo motor|Electromechanical device that produces torque and velocity based on the supplied current and voltage|
-|5|Gears|A toothed wheel that works with others to alter the relation between the speed of a driving mechanism and the speed of the driven parts.|
-|6|Receiver circuit|any of various devices that accept signals, such as radio waves|
-|7|Wire|to connect components|
-|8|IR Sensor|Motion detectors|
-|9|Arcrylic sheet,Hot glue gun and Cutter|
+|1|Arduino|open source platform easy to use hardware and software|-|
+|2|Dc motor|Electrical machine that convert electrical energy into mechanical energy|-|
+|3|Battery|Device that store chemical energy and converts it to electrical energy|-|
+|4|Servo motor|Electromechanical device that produces torque and velocity based on the supplied current and voltage|-|
+|5|Gears|A toothed wheel that works with others to alter the relation between the speed of a driving mechanism and the speed of the driven parts.|-|
+|6|Receiver circuit|any of various devices that accept signals, such as radio waves|-|
+|7|Wire|to connect components|-|
+|8|IR Sensor|Motion detectors|-|
+|9|Arcrylic sheet,Hot glue gun and Cutter|-|
 
 ## More information
 ## 1)ARDUINO
