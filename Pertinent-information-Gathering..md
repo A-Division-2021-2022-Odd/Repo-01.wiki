@@ -32,7 +32,7 @@
 
 ![](https://www.electronicscomp.com/image/cache/catalog/arduino-uno-r3-smd-800x800.jpg)
 
-### Arduino board can provide a quick tool in development of VLSI test bench especially of sensors. Main advantages are fast processing and easy interface. Today, with increasing number of people using open source software and hardware devices day after day, technology is forming a new dimension by making complicated things look easier and interesting. These open sources provide free or virtually low costs, highly reliable and affordable technology.Arduino boards are capable to read inputs - light on a sensor, a finger on a button, or a Twitter message - and turn it into an output - activating a motor, turning on an LED, publishing something online. You can tell your board what to do by sending a set of instructions to the microcontroller on the board. Today Arduino is most commonly used for the control of traffic lights.
+### Arduino board can provide a quick tool in development of VLSI test bench especially of sensors. Main advantages are fast processing and easy interface. .Arduino boards are capable to read inputs - light on a sensor, a finger on a button, or a Twitter message - and turn it into an output - activating a motor, turning on an LED, publishing something online. You can tell your board what to do by sending a set of instructions to the microcontroller on the board. Today Arduino is most commonly used for the control of traffic lights.
 
 ## 2)Dc motor
 
