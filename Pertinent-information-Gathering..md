@@ -91,6 +91,8 @@
 ### IR sensors are used to detect motion and the sensor elements detect the heat radiation (infra-red radiation) which helps to change over the time and space due to moment of people or any object.The emitter is an IR LED and the detector is and IR photodiode. As the IR photodiode is sensitive to the IR light emitted by the IR LED, the LED reflects off to the object and is detected by the receiver
 
 
+![](https://github.com/A-Division-2021-2022-Odd/Repo-01/blob/main/Model%201.jpg)
+
 
 # REFERENCE
 [https://youtu.be/DfznnKUwywQ](https://youtu.be/DfznnKUwywQ)
