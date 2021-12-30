@@ -79,10 +79,14 @@
 
 ## 7) Wire
 
+![](http://www.vyga.in/wp-content/uploads/2020/12/45aeae7b24afe07e18ba350ded40bba1.jpg)
+
 ###  Electrical cables work by providing a low resistance path for the current to flow through. Electrical cables consist of a core of metal wire offering good conductivity such as copper or aluminium, along with other material layers including insulation, tapes, screens, armouring for mechanical protection, and sheathing. These additional layers are designed principally to allow the metal core to continue to conduct electrical current safely in the environment it is installed in. A good conductor is made of a material whose atomic structure has loosely bound electrons in its outer shell which can move across the atomic matrix of the material  This movement of electrons is known as the current flow. On the contrary, good insulators have tightly bound electrons which make it difficult for this current flow.
 
 
 ## 8) IR sensors
+
+![](https://i2.wp.com/solarduino.com/wp-content/uploads/2020/01/ir3.png?resize=806%2C498&ssl=1)
 
 ### IR sensors are used to detect motion and the sensor elements detect the heat radiation (infra-red radiation) which helps to change over the time and space due to moment of people or any object.The emitter is an IR LED and the detector is and IR photodiode. As the IR photodiode is sensitive to the IR light emitted by the IR LED, the LED reflects off to the object and is detected by the receiver
 
