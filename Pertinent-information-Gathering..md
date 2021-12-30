@@ -1,4 +1,4 @@
-# 1. Kinetic animals
+# 1. **Kinetic Animals**
 
 ## Team information
 
@@ -6,8 +6,8 @@
 |-----|------------|-----------|-------|------|----------|
 |1|Sushant Bhajantri|01fe21bcv009|108|01fe21bcv009@kletech.ac.in|8310464248|
 |2|Kartik Gayakwad|01fe21bcv008|107|01fe21bcv008@kletech.ac.in|7483354962|
-|3|Sahan D|01fe21bbt008|158|01fe21bbt008@kletech.ac.in|8861402136|
-|4|Prerana koliwad|01fe21bbt001|151|01fe21bbt001@kletech.ac.in|9611523582|
+|3|Sahana D|01fe21bbt008|158|01fe21bbt008@kletech.ac.in|8861402136|
+|4|Prerana Koliwad|01fe21bbt001|151|01fe21bbt001@kletech.ac.in|9611523582|
 
 ## INTRODUCTION
 
