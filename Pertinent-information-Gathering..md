@@ -8,8 +8,8 @@ NK stores is looking for manufacturing of decorative models of kinetic animals t
 
 ## Reference videos
 
-|sl.no|Name of the project|Mechanism|Links|
-|-----|-------------------|---------|-----|
+|sl.no|Name of the project|Components|Mechanism|Links|
+|-----|-------------------|----------|---------|-----|
 |1|
 |2|
 |3|
