@@ -1,10 +1,23 @@
 # 1. **Kinetic Animals**
-
-
+##  Need Statement
+NK stores is looking for manufacturing of decorative models of kinetic animals to attract the customers.
 
 ## INTRODUCTION
 
 ### Kinetic animals are the movable art modles which has a significant motion on the basis of various mechanisms ,arts,planningetc.These mpdles do perform a specific task and produce desired output by recieving a particular inputs. These modles are designed by various process that includes coding,mechatronics, planning etc. These modules have their own specific uses and mostly used in fields of entertainment and kinetics.Real world animals are represented as kinetic animals.
+
+## Reference videos
+
+|sl.no|Name of the project|Mechanism|Links|
+|-----|-------------------|---------|-----|
+|1|
+|2|
+|3|
+|4|
+|5|
+|6|
+|7|
+|8|
 
 #  Pertinent information gathering 
 
@@ -97,18 +110,7 @@
 [https://youtu.be/DfznnKUwywQ](https://youtu.be/DfznnKUwywQ)
 (From 1:36 - 2:30 )
 
-## Reference videos
 
-|sl.no|Name of the project|Mechanism|Links|
-|-----|-------------------|---------|-----|
-|1|
-|2|
-|3|
-|4|
-|5|
-|6|
-|7|
-|8|
 
 
 
