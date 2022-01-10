@@ -97,6 +97,19 @@
 [https://youtu.be/DfznnKUwywQ](https://youtu.be/DfznnKUwywQ)
 (From 1:36 - 2:30 )
 
+## Reference videos
+
+|sl.no|Name of the project|Mechanism|Links|
+|-----|-------------------|---------|-----|
+|1|
+|2|
+|3|
+|4|
+|5|
+|6|
+|7|
+|8|
+
 
 
 
