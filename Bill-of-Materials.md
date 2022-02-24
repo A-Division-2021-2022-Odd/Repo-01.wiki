@@ -17,3 +17,6 @@
 CRICUT DAIGRAM
 
 ![](https://raw.githubusercontent.com/A-Division-2021-2022-Odd/Repo-01/2bdeb5f2f6545d4eeacf8180e53076c35d2bf901/cricut%20daigram.jpeg)
+
+fLOW CHART
+
