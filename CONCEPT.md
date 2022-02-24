@@ -20,3 +20,6 @@ CRICUT DAIGRAM
 
 fLOW CHART
 
+![](https://raw.githubusercontent.com/A-Division-2021-2022-Odd/Repo-01/355fc0c3778fc14b180746171cc4010e9a70b67c/flowchart%201.png)
+
+
